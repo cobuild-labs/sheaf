@@ -6,6 +6,15 @@
     <description>Updates for Sheaf: PDF Reader for Mac.</description>
     <language>en</language>
     <item>
+      <title>Sheaf 0.9.6</title>
+      <pubDate>Fri, 04 Dec 2026 11:45:00 +0000</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>0.9.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>New in Sheaf 0.9.6:</p><ul><li>Copy as Table handles tight, number-heavy tables column by column, and you can drag a box over part of a table to copy just that part.</li><li>Better table finding for PDF to Excel and CoBuild for Claude.</li><li>Smoother Apple Pencil and pen strokes.</li><li>Scribble over ink to erase it.</li><li>General bug fixes and performance improvements.</li></ul>]]></description>
+      <enclosure url="https://github.com/cobuild-labs/sheaf/releases/download/v0.9.6/Sheaf.dmg" sparkle:edSignature="9noz8BWRV39m7eFdPw46EJfG7LkoErGS/Rb69KHtqtdDoITFXMpwIHuyavZQ5VzURUZL59GYb6mUTmwjIItTAQ==" length="16143791" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Sheaf 0.9.5</title>
       <pubDate>Tue, 17 Nov 2026 02:00:00 +0000</pubDate>
       <sparkle:version>4</sparkle:version>
