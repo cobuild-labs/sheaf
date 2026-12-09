@@ -6,6 +6,15 @@
     <description>Updates for Sheaf: PDF Reader for Mac.</description>
     <language>en</language>
     <item>
+      <title>Sheaf 0.9.7</title>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>0.9.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>New in Sheaf 0.9.7:</p><ul><li>A new Home with Recent, PDFs, Notebooks and Tools.</li><li>Import Notes: bring your notes over from GoodNotes and Notability, or folders of PDFs with their recordings.</li><li>Notebooks keep your handwriting linked to the audio, so you can tap what you wrote to hear what was said.</li><li>General bug fixes and performance improvements.</li></ul>]]></description>
+      <enclosure url="https://github.com/cobuild-labs/sheaf/releases/download/v0.9.7/Sheaf.dmg" sparkle:edSignature="wrbYUFO1nKiOSPzGhjOUuNJveBb4xij0BOAyC+kwQYWbN1CE3PGJFMEsP5PwJSTQy1gxrZrxf9XVv8jkvv5ICA==" length="16855896" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Sheaf 0.9.6</title>
       <pubDate>Fri, 04 Dec 2026 11:45:00 +0000</pubDate>
       <sparkle:version>5</sparkle:version>
