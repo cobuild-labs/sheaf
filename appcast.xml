@@ -6,6 +6,15 @@
     <description>Updates for Sheaf: PDF Reader for Mac.</description>
     <language>en</language>
     <item>
+      <title>Sheaf 0.9.8</title>
+      <pubDate>Fri, 11 Dec 2026 16:30:00 +0000</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>0.9.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>New in Sheaf 0.9.8:</p><ul><li>Sheaf's AI is built in for everyone, with nothing to set up.</li><li>Lifetime licences now work with an optional AI add-on for the built-in AI.</li><li>General bug fixes and performance improvements.</li></ul>]]></description>
+      <enclosure url="https://github.com/cobuild-labs/sheaf/releases/download/v0.9.8/Sheaf.dmg" sparkle:edSignature="HsCo+qErq7XuWQF/1ZTRVVI3zY43PHM3YwL0/GlgCoNK5xn1KrIRKVEtk2BtKXzfCHOwGgz8a2I22sDSUOW+AA==" length="16719112" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Sheaf 0.9.7</title>
       <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
       <sparkle:version>6</sparkle:version>
