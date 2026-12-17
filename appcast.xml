@@ -6,6 +6,15 @@
     <description>Updates for Sheaf: PDF Reader for Mac.</description>
     <language>en</language>
     <item>
+      <title>Sheaf 0.9.9</title>
+      <pubDate>Thu, 17 Dec 2026 09:30:00 +0000</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>0.9.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>New in Sheaf 0.9.9:</p><ul><li>Sign in with Google or email to use AI. One sign-in covers every CoBuild app on your Mac.</li><li>Tool names on the Annotate strip are easy to read in light and dark.</li><li>General bug fixes and performance improvements.</li></ul>]]></description>
+      <enclosure url="https://github.com/cobuild-labs/sheaf/releases/download/v0.9.9/Sheaf.dmg" sparkle:edSignature="rgKIMh4jOiif3HHkKbPeUOjefIUT/pclDjnFCadbJAXB8pxV+jTVYGAhdUPuZz2e4sTMOl0lGQVswGwPVIhXCg==" length="16903517" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Sheaf 0.9.8</title>
       <pubDate>Fri, 11 Dec 2026 16:30:00 +0000</pubDate>
       <sparkle:version>7</sparkle:version>
